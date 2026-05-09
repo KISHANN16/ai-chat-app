@@ -1,4 +1,4 @@
-const API_KEY = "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";
+const API_KEY = "";
 
 async function sendMessage(){
 
